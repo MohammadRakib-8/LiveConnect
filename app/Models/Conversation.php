@@ -52,7 +52,6 @@ public function scopeWhereNotDeleted($query)
 
         return $query->where(function ($query) use ($userId){
 
-            #where message is not deleted
             $query->whereHas('messages',function($query) use($userId){
 
                 $query->where(function ($query) use($userId){
@@ -66,7 +65,6 @@ public function scopeWhereNotDeleted($query)
 
 
             })
-             #include conversations without messages
               ->orWhereDoesntHave('messages');
 
 

@@ -65,7 +65,6 @@ class ChatList extends Component
     if ($receiverAlsoDeleted) {
 
         $conversation->forceDelete();
-        # code...
     }
 
 

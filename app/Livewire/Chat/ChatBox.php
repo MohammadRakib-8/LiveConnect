@@ -53,7 +53,6 @@ class ChatBox extends Component
             $this->loadedMessages = $messages->reverse();
 
             if ($messages->isNotEmpty()) {
-                // We capture the oldest ID so we know where to start fetching older messages from
                 $this->oldestMessageId = $messages->first()->id;
             }
 
