@@ -10,6 +10,11 @@
             <div class="bg-white dark:bg-gray-800 overflow-hidden shadow-sm sm:rounded-lg">
                 <div class="p-6 text-gray-900 dark:text-gray-100">
                     {{ __("You're logged in!") }}
+                     <button x-bind:disabled="!(body && body.trim())" 
+                                class="col-span-2 bg-green-200 text-black rounded-lg disabled:opacity-50 disabled:cursor-not-allowed transition" 
+                                type='submit'>
+                            Send
+                        </button>
                 </div>
             </div>
 

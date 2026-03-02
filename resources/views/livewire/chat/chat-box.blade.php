@@ -30,6 +30,17 @@
 
     @if($conversationId)
         <header class="border-b border-gray-150 rounded-b-xl p-3 flex items-center gap-3 bg-white">
+            
+            {{-- Back Button--}}
+            <button 
+                wire:click="$dispatch('resetSelection')" 
+                class="lg:hidden p-1 rounded-full hover:bg-gray-100 focus:outline-none"
+            >
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-gray-600" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7" />
+                </svg>
+            </button>
+
             @if($selectedConversation && $selectedConversation->getReceiver())
                 <img src="{{ $selectedConversation->getReceiver()->profile_photo_url ?? 'https://picsum.photos/200/200?random' }}"
                      class="w-10 h-10 rounded-full object-cover" />

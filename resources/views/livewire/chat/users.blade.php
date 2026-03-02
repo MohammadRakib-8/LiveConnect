@@ -10,7 +10,7 @@
             
 
 
-        <div class="w-full bg-lime-50 border border-gray-200 rounded-lg p-5 shadow">
+        <div class="w-full bg-white border border-gray-200 rounded-lg p-5 shadow">
 
             <div class="flex flex-col items-center pb-10">
 

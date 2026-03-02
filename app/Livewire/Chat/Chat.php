@@ -11,7 +11,8 @@ class Chat extends Component
     public $query;
     public $selectedConversation;
 
-    protected $listeners = ['selectConversation'];
+    // Added listener for the event from ChatList and potential Back button
+    protected $listeners = ['selectConversation', 'resetSelection'];
 
     public function selectConversation($conversationId)
     {
@@ -22,6 +23,12 @@ class Chat extends Component
             ->where('receiver_id', auth()->id())
             ->whereNull('read_at')
             ->update(['read_at' => now()]);
+    }
+
+    // Method to go back to the list on mobile
+    public function resetSelection()
+    {
+        $this->selectedConversation = null;
     }
 
     public function mount($query = null)

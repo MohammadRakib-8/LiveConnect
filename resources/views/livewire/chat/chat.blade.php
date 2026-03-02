@@ -12,13 +12,16 @@
 </div>
 
  --}}
+
 <div class="fixed h-full w-full flex border-s border-gray-200 bg-white border lg:shadow-sm overflow-hidden inset-0 lg:top-16 lg:inset-x-2 m-auto lg:h-[90%] rounded-t-lg">
 
-    <div class="hidden lg:flex relative w-full md:w-[320px] xl:w-[400px]  h-full border">
+   
+    <div class="{{ $selectedConversation ? 'hidden' : 'block' }} lg:flex relative w-full md:w-[320px] xl:w-[400px] h-full border">
         <livewire:chat.chat-list :selectedConversation="$selectedConversation" />
     </div>
 
-    <div class="grid w-full border-l h-full relative " style="contain:content">
+
+    <div class="{{ $selectedConversation ? 'flex' : 'hidden' }} lg:grid w-full border-l h-full relative " style="contain:content">
         
         <livewire:chat.chat-box 
             :conversationId="$selectedConversation?->id" 
