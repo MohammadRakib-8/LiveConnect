@@ -32,7 +32,7 @@ class UserOnline implements ShouldBroadcast
     public function broadcastOn(): array
     {
         return [
-            new PrivateChannel('user.' . $this->user->id),
+            new PrivateChannel('users.' . $this->user->id),
         ];
     }
     public function broadcastWith(): array

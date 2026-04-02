@@ -2,7 +2,9 @@
 
 use Illuminate\Support\Facades\Broadcast;
 
-Broadcast::channel('App.Models.User.{id}', function ($user, $id) {
+Broadcast::routes();
+
+Broadcast::channel('App.Models.users.{id}', function ($user, $id) {
     return (int) $user->id === (int) $id;
 });
 

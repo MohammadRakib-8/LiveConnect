@@ -184,6 +184,8 @@ class ChatBox extends Component
 
     public function broadcastNotifications($event)
     {
+        //  dd('BROADCAST RECEIVED!', $event);
+        
         if (!$this->selectedConversation) {
             return;
         }
