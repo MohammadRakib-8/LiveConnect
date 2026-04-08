@@ -46,6 +46,8 @@ public function unreadMessagesCount(){
     ->count();
 }
 
+
+
 public function scopeWhereNotDeleted($query) 
      {
         $userId=auth()->id();
